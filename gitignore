@@ -1,0 +1,24 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled binaries
+sfml-app
+*.exe
+*.out
+a.out
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# IDE folders
+.vscode/
+.idea/
+
+# UML/evaluation PDFs (optional - remove these lines if you want them on GitHub)
+*_UML.pdf
+*_UML_OLD.jpg
